@@ -1,0 +1,21 @@
+name: ArenaAPI
+main: com.arenaapi.ArenaApiPlugin
+version: 1.0.0
+api-version: '1.20'
+author: YourServer
+description: Generic, game-agnostic arena/minigame framework.
+
+commands:
+  arena:
+    description: Manage and interact with arenas.
+    usage: /arena <create|remove|join|leave|list|info|setbound1|setbound2|addregion|addteam|setteamspawn|setlobby|forcestart|setgametype>
+    permission: arenaapi.command
+    permission-message: You don't have permission to use this command.
+
+permissions:
+  arenaapi.command:
+    description: Allows use of the /arena command for joining/leaving.
+    default: true
+  arenaapi.admin:
+    description: Allows arena creation/editing/administration.
+    default: op
